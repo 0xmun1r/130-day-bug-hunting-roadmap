@@ -1,0 +1,200 @@
+[
+ {
+  "slug": "foundations",
+  "name": "Web & HTTP foundations",
+  "emoji": "🧭",
+  "blurb": "URLs, HTTP, cookies, sessions, browser DevTools and Burp basics."
+ },
+ {
+  "slug": "recon",
+  "name": "Recon & content discovery",
+  "emoji": "🛰️",
+  "blurb": "Mapping an application and finding hidden content, legally and safely."
+ },
+ {
+  "slug": "authentication",
+  "name": "Authentication",
+  "emoji": "🔐",
+  "blurb": "Enumeration, brute force, 2FA, remember-me and password reset flaws."
+ },
+ {
+  "slug": "access-control",
+  "name": "Access control & IDOR",
+  "emoji": "🚪",
+  "blurb": "Vertical and horizontal privilege escalation, IDOR and broken workflows."
+ },
+ {
+  "slug": "sql-injection",
+  "name": "SQL injection",
+  "emoji": "💉",
+  "blurb": "UNION, blind, error-based, time-based and out-of-band SQLi."
+ },
+ {
+  "slug": "cross-site-scripting",
+  "name": "Cross-site scripting (XSS)",
+  "emoji": "🧩",
+  "blurb": "Reflected, stored and DOM XSS in every context, CSP and filter bypasses."
+ },
+ {
+  "slug": "csrf",
+  "name": "CSRF & SameSite",
+  "emoji": "🎭",
+  "blurb": "Forged cross-site requests, token flaws and SameSite bypasses."
+ },
+ {
+  "slug": "clickjacking",
+  "name": "Clickjacking",
+  "emoji": "🖼️",
+  "blurb": "UI redressing, frame busters and framing defenses."
+ },
+ {
+  "slug": "cors",
+  "name": "CORS & Same-Origin Policy",
+  "emoji": "🔀",
+  "blurb": "Cross-origin trust, misconfigured CORS and data exposure."
+ },
+ {
+  "slug": "xxe",
+  "name": "XML external entity (XXE)",
+  "emoji": "📄",
+  "blurb": "Parser behavior, entities, blind XXE and safe configuration."
+ },
+ {
+  "slug": "ssrf",
+  "name": "Server-side request forgery (SSRF)",
+  "emoji": "🎯",
+  "blurb": "Making the server fetch what it should not; filters and blind SSRF."
+ },
+ {
+  "slug": "file-path-traversal",
+  "name": "Path traversal",
+  "emoji": "📂",
+  "blurb": "Escaping the intended directory and reading files."
+ },
+ {
+  "slug": "os-command-injection",
+  "name": "OS command injection",
+  "emoji": "⚙️",
+  "blurb": "Reaching the shell through unsafe input, including blind channels."
+ },
+ {
+  "slug": "file-upload",
+  "name": "File upload vulnerabilities",
+  "emoji": "📤",
+  "blurb": "Validation flaws, web shells in labs, polyglots and upload races."
+ },
+ {
+  "slug": "server-side-template-injection",
+  "name": "Server-side template injection (SSTI)",
+  "emoji": "🧬",
+  "blurb": "Template engines, detection, sandboxes and exploitation."
+ },
+ {
+  "slug": "deserialization",
+  "name": "Insecure deserialization",
+  "emoji": "📦",
+  "blurb": "Object reconstruction, gadget chains and safe alternatives."
+ },
+ {
+  "slug": "logic-flaws",
+  "name": "Business logic vulnerabilities",
+  "emoji": "🧠",
+  "blurb": "Broken assumptions about workflows, state and user behavior."
+ },
+ {
+  "slug": "information-disclosure",
+  "name": "Information disclosure",
+  "emoji": "🔎",
+  "blurb": "Errors, debug pages, backups and version-control leaks."
+ },
+ {
+  "slug": "jwt",
+  "name": "JWT attacks",
+  "emoji": "🎫",
+  "blurb": "Signature verification, header injection and algorithm confusion."
+ },
+ {
+  "slug": "oauth",
+  "name": "OAuth authentication",
+  "emoji": "🔑",
+  "blurb": "Flow design flaws, redirect_uri issues and token theft."
+ },
+ {
+  "slug": "api-testing",
+  "name": "API testing",
+  "emoji": "🔌",
+  "blurb": "Documentation, hidden endpoints, mass assignment, parameter pollution."
+ },
+ {
+  "slug": "graphql",
+  "name": "GraphQL",
+  "emoji": "🕸️",
+  "blurb": "Introspection, hidden fields, brute force and CSRF over GraphQL."
+ },
+ {
+  "slug": "nosql-injection",
+  "name": "NoSQL injection",
+  "emoji": "🍃",
+  "blurb": "Syntax and operator injection against NoSQL databases."
+ },
+ {
+  "slug": "host-header",
+  "name": "HTTP Host header attacks",
+  "emoji": "🏷️",
+  "blurb": "Reset poisoning, routing-based SSRF and connection state flaws."
+ },
+ {
+  "slug": "web-cache-poisoning",
+  "name": "Web cache poisoning",
+  "emoji": "☠️",
+  "blurb": "Unkeyed inputs, cache keys and design flaws."
+ },
+ {
+  "slug": "web-cache-deception",
+  "name": "Web cache deception",
+  "emoji": "🕵️",
+  "blurb": "Tricking caches into storing private responses."
+ },
+ {
+  "slug": "request-smuggling",
+  "name": "HTTP request smuggling",
+  "emoji": "🚚",
+  "blurb": "Parser disagreement, HTTP/2 desync and client-side desync (labs only)."
+ },
+ {
+  "slug": "prototype-pollution",
+  "name": "Prototype pollution",
+  "emoji": "🧪",
+  "blurb": "Client-side and server-side prototype pollution."
+ },
+ {
+  "slug": "dom-based",
+  "name": "DOM-based vulnerabilities",
+  "emoji": "🌳",
+  "blurb": "Web messages, DOM redirects, cookie manipulation and clobbering."
+ },
+ {
+  "slug": "websockets",
+  "name": "WebSockets",
+  "emoji": "🔁",
+  "blurb": "Message manipulation, handshake and cross-site WebSocket hijacking."
+ },
+ {
+  "slug": "race-conditions",
+  "name": "Race conditions",
+  "emoji": "⏱️",
+  "blurb": "Limit overruns, multi-endpoint and single-packet attacks."
+ },
+ {
+  "slug": "llm-attacks",
+  "name": "Web LLM attacks",
+  "emoji": "🤖",
+  "blurb": "Excessive agency, prompt injection and insecure output handling."
+ },
+ {
+  "slug": "practice",
+  "name": "Capstone practice & methodology",
+  "emoji": "🏁",
+  "blurb": "Mystery labs, Juice Shop, WebGoat, NahamStore, retesting and your methodology."
+ }
+]

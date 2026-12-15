@@ -1,0 +1,12 @@
+name: Broken link or wrong lab
+description: A link is dead, redirects elsewhere, or the lab does not match the topic
+labels: [links]
+body:
+  - type: input
+    attributes: { label: Day number, placeholder: "e.g. 043" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: The broken URL }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What is the correct link or lab? }

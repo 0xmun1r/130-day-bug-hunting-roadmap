@@ -1,0 +1,9 @@
+name: Plan suggestion
+description: Suggest a better topic order, a new free lab or a missing topic
+labels: [plan]
+body:
+  - type: textarea
+    attributes: { label: What should change and why? }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Free resource link (if any) }

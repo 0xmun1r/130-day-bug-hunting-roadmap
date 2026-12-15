@@ -1,0 +1,218 @@
+{
+ "phases": [
+  {
+   "id": 0,
+   "name": "RECON & SETUP",
+   "blurb": "Legal boundaries, Burp, mapping, content discovery.",
+   "weeks": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 1,
+   "name": "IDENTITY",
+   "blurb": "Authentication and access control: who are you, what may you do.",
+   "weeks": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": 2,
+   "name": "INJECTION",
+   "blurb": "SQL injection and XSS across every context.",
+   "weeks": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": 3,
+   "name": "BROWSER TRUST",
+   "blurb": "CSRF, SameSite, clickjacking, SOP and CORS.",
+   "weeks": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": 4,
+   "name": "SERVER INTERNALS",
+   "blurb": "XXE, SSRF, traversal, command injection, upload, SSTI, deserialization, logic.",
+   "weeks": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id": 5,
+   "name": "MODERN STACK",
+   "blurb": "JWT, OAuth, APIs, GraphQL, NoSQL.",
+   "weeks": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": 6,
+   "name": "ADVANCED",
+   "blurb": "Host header, caches, smuggling, prototype pollution, WebSockets, races.",
+   "weeks": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": 7,
+   "name": "CAPSTONE",
+   "blurb": "No hints, mystery labs, retesting, your own methodology.",
+   "weeks": [
+    25,
+    26
+   ]
+  }
+ ],
+ "weeks": {
+  "1": {
+   "emoji": "🧭",
+   "title": "Start, Legal Boundaries, Scope & Free Lab Setup",
+   "days": "1-5"
+  },
+  "2": {
+   "emoji": "🛰️",
+   "title": "Browser, Burp, Mapping & Content Discovery",
+   "days": "6-10"
+  },
+  "3": {
+   "emoji": "🔐",
+   "title": "Authentication I - Enumeration & Brute-force Logic",
+   "days": "11-15"
+  },
+  "4": {
+   "emoji": "🔑",
+   "title": "Authentication II - MFA, Remember-me & Password Reset",
+   "days": "16-20"
+  },
+  "5": {
+   "emoji": "🚪",
+   "title": "Access Control I - Admin Functions & Vertical Escalation",
+   "days": "21-25"
+  },
+  "6": {
+   "emoji": "🪪",
+   "title": "Access Control II - Horizontal Escalation, IDOR & Workflow",
+   "days": "26-30"
+  },
+  "7": {
+   "emoji": "💉",
+   "title": "SQL Injection I - Data Retrieval, Login Bypass & UNION",
+   "days": "31-35"
+  },
+  "8": {
+   "emoji": "🗄️",
+   "title": "SQL Injection II - Database Enumeration & Blind SQLi",
+   "days": "36-40"
+  },
+  "9": {
+   "emoji": "⏱️",
+   "title": "SQL Injection III - Time-based, OAST & Filter Bypass",
+   "days": "41-45"
+  },
+  "10": {
+   "emoji": "📜",
+   "title": "Cross-Site Scripting I - HTML, Attribute & DOM Basics",
+   "days": "46-50"
+  },
+  "11": {
+   "emoji": "🧩",
+   "title": "Cross-Site Scripting II - JavaScript Contexts & Filters",
+   "days": "51-55"
+  },
+  "12": {
+   "emoji": "🛡️",
+   "title": "Cross-Site Scripting III - Impact, CSP & AngularJS",
+   "days": "56-60"
+  },
+  "13": {
+   "emoji": "🎭",
+   "title": "CSRF & SameSite",
+   "days": "61-65"
+  },
+  "14": {
+   "emoji": "🖼️",
+   "title": "Clickjacking, Same-Origin Policy & CORS",
+   "days": "66-70"
+  },
+  "15": {
+   "emoji": "📄",
+   "title": "XML External Entity (XXE)",
+   "days": "71-75"
+  },
+  "16": {
+   "emoji": "🌐",
+   "title": "SSRF & Path Traversal",
+   "days": "76-80"
+  },
+  "17": {
+   "emoji": "⚙️",
+   "title": "OS Command Injection & File Upload",
+   "days": "81-85"
+  },
+  "18": {
+   "emoji": "🧬",
+   "title": "SSTI & Insecure Deserialization",
+   "days": "86-90"
+  },
+  "19": {
+   "emoji": "🧠",
+   "title": "Business Logic & Information Disclosure",
+   "days": "91-95"
+  },
+  "20": {
+   "emoji": "🎫",
+   "title": "JWT & OAuth",
+   "days": "96-100"
+  },
+  "21": {
+   "emoji": "🔌",
+   "title": "API Testing, GraphQL & NoSQL Injection",
+   "days": "101-105"
+  },
+  "22": {
+   "emoji": "🏷️",
+   "title": "Host Header & Web Cache Attacks",
+   "days": "106-110"
+  },
+  "23": {
+   "emoji": "🚚",
+   "title": "HTTP Request Smuggling",
+   "days": "111-115"
+  },
+  "24": {
+   "emoji": "🧪",
+   "title": "Prototype Pollution, DOM, WebSockets & Race Conditions",
+   "days": "116-120"
+  },
+  "25": {
+   "emoji": "🔗",
+   "title": "Advanced Integration & Free Challenge Rooms",
+   "days": "121-125"
+  },
+  "26": {
+   "emoji": "🏁",
+   "title": "Capstone - Mystery Labs, Re-testing & Personal Methodology",
+   "days": "126-130"
+  }
+ }
+}

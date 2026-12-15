@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1040" role="img" aria-label="130 Day Bug Hunting Roadmap: 8 phases, 26 weeks, 130 days">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#0d1a1a"/></linearGradient><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5cc8ff" stroke-opacity=".07"/></pattern>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#3dff8f"/><stop offset=".5" stop-color="#5cc8ff"/><stop offset="1" stop-color="#b48cff"/></linearGradient></defs>
+<rect width="1000" height="1040" rx="18" fill="url(#bg)"/><rect width="1000" height="1040" rx="18" fill="url(#g)"/>
+<rect x="1" y="1" width="998" height="1038" rx="17" fill="none" stroke="#5cc8ff" stroke-opacity=".3"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<text x="40" y="58" font-size="28" font-weight="800" fill="url(#t)">THE ROADMAP <tspan fill="#9fb2c3" font-weight="600" font-size="18">  130 days · 26 weeks · 8 phases</tspan></text>
+<text x="40" y="84" font-size="15" fill="#9fb2c3">Follow the line. Already know a phase? Jump ahead to where your skills end.</text>
+<path id="route" d="M260,196 L740,196 L740,416 L260,416 L260,636 L740,636 L740,856 L260,856" fill="none" stroke="#1f2b38" stroke-width="8" stroke-linejoin="round"/>
+<path d="M260,196 L740,196 L740,416 L260,416 L260,636 L740,636 L740,856 L260,856" fill="none" stroke="url(#t)" stroke-width="3" stroke-dasharray="3 15" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="stroke-dashoffset" from="0" to="-36" dur="1.4s" repeatCount="indefinite"/></path>
+<g><rect x="40" y="110" width="440" height="172" rx="14" fill="#0f1722" stroke="#3dff8f" stroke-opacity=".85" stroke-width="2"/><rect x="40" y="124" width="5" height="144" rx="2.5" fill="#3dff8f"/>
+<circle cx="66" cy="136" r="6" fill="#3dff8f"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="84" y="141" font-size="13" letter-spacing="3" fill="#3dff8f" font-weight="700">PHASE 0</text>
+<text x="64" y="172" font-size="24" font-weight="800" fill="#f3f6fa">RECON &amp; SETUP</text>
+<text x="460" y="141" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 1-2 · Days 1-10</text>
+<text x="64" y="198" font-size="14" fill="#b9c8d6">Legal boundaries, Burp, mapping, content discovery.</text>
+<rect x="64" y="230" width="44" height="40" rx="8" fill="#16212e" stroke="#3dff8f" stroke-opacity=".5"/><text x="86" y="249" font-size="17" text-anchor="middle">🧭</text><text x="86" y="264" font-size="10" text-anchor="middle" fill="#9fb2c3">W1</text>
+<rect x="116" y="230" width="44" height="40" rx="8" fill="#16212e" stroke="#3dff8f" stroke-opacity=".5"/><text x="138" y="249" font-size="17" text-anchor="middle">🛰️</text><text x="138" y="264" font-size="10" text-anchor="middle" fill="#9fb2c3">W2</text>
+</g>
+<g><rect x="520" y="110" width="440" height="172" rx="14" fill="#0f1722" stroke="#5cc8ff" stroke-opacity=".85" stroke-width="2"/><rect x="520" y="124" width="5" height="144" rx="2.5" fill="#5cc8ff"/>
+<circle cx="546" cy="136" r="6" fill="#5cc8ff"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+<text x="564" y="141" font-size="13" letter-spacing="3" fill="#5cc8ff" font-weight="700">PHASE 1</text>
+<text x="544" y="172" font-size="24" font-weight="800" fill="#f3f6fa">IDENTITY</text>
+<text x="940" y="141" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 3-6 · Days 11-30</text>
+<text x="544" y="198" font-size="14" fill="#b9c8d6">Authentication and access control: who are you, what</text>
+<text x="544" y="217" font-size="14" fill="#b9c8d6">may you do.</text>
+<rect x="544" y="230" width="44" height="40" rx="8" fill="#16212e" stroke="#5cc8ff" stroke-opacity=".5"/><text x="566" y="249" font-size="17" text-anchor="middle">🔐</text><text x="566" y="264" font-size="10" text-anchor="middle" fill="#9fb2c3">W3</text>
+<rect x="596" y="230" width="44" height="40" rx="8" fill="#16212e" stroke="#5cc8ff" stroke-opacity=".5"/><text x="618" y="249" font-size="17" text-anchor="middle">🔑</text><text x="618" y="264" font-size="10" text-anchor="middle" fill="#9fb2c3">W4</text>
+<rect x="648" y="230" width="44" height="40" rx="8" fill="#16212e" stroke="#5cc8ff" stroke-opacity=".5"/><text x="670" y="249" font-size="17" text-anchor="middle">🚪</text><text x="670" y="264" font-size="10" text-anchor="middle" fill="#9fb2c3">W5</text>
+<rect x="700" y="230" width="44" height="40" rx="8" fill="#16212e" stroke="#5cc8ff" stroke-opacity=".5"/><text x="722" y="249" font-size="17" text-anchor="middle">🪪</text><text x="722" y="264" font-size="10" text-anchor="middle" fill="#9fb2c3">W6</text>
+</g>
+<g><rect x="520" y="330" width="440" height="172" rx="14" fill="#0f1722" stroke="#ffb454" stroke-opacity=".85" stroke-width="2"/><rect x="520" y="344" width="5" height="144" rx="2.5" fill="#ffb454"/>
+<circle cx="546" cy="356" r="6" fill="#ffb454"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<text x="564" y="361" font-size="13" letter-spacing="3" fill="#ffb454" font-weight="700">PHASE 2</text>
+<text x="544" y="392" font-size="24" font-weight="800" fill="#f3f6fa">INJECTION</text>
+<text x="940" y="361" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 7-12 · Days 31-60</text>
+<text x="544" y="418" font-size="14" fill="#b9c8d6">SQL injection and XSS across every context.</text>
+<rect x="544" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ffb454" stroke-opacity=".5"/><text x="566" y="469" font-size="17" text-anchor="middle">💉</text><text x="566" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W7</text>
+<rect x="596" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ffb454" stroke-opacity=".5"/><text x="618" y="469" font-size="17" text-anchor="middle">🗄️</text><text x="618" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W8</text>
+<rect x="648" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ffb454" stroke-opacity=".5"/><text x="670" y="469" font-size="17" text-anchor="middle">⏱️</text><text x="670" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W9</text>
+<rect x="700" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ffb454" stroke-opacity=".5"/><text x="722" y="469" font-size="17" text-anchor="middle">📜</text><text x="722" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W10</text>
+<rect x="752" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ffb454" stroke-opacity=".5"/><text x="774" y="469" font-size="17" text-anchor="middle">🧩</text><text x="774" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W11</text>
+<rect x="804" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ffb454" stroke-opacity=".5"/><text x="826" y="469" font-size="17" text-anchor="middle">🛡️</text><text x="826" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W12</text>
+</g>
+<g><rect x="40" y="330" width="440" height="172" rx="14" fill="#0f1722" stroke="#ff5c7a" stroke-opacity=".85" stroke-width="2"/><rect x="40" y="344" width="5" height="144" rx="2.5" fill="#ff5c7a"/>
+<circle cx="66" cy="356" r="6" fill="#ff5c7a"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="0.8999999999999999s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle>
+<text x="84" y="361" font-size="13" letter-spacing="3" fill="#ff5c7a" font-weight="700">PHASE 3</text>
+<text x="64" y="392" font-size="24" font-weight="800" fill="#f3f6fa">BROWSER TRUST</text>
+<text x="460" y="361" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 13-14 · Days 61-70</text>
+<text x="64" y="418" font-size="14" fill="#b9c8d6">CSRF, SameSite, clickjacking, SOP and CORS.</text>
+<rect x="64" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ff5c7a" stroke-opacity=".5"/><text x="86" y="469" font-size="17" text-anchor="middle">🎭</text><text x="86" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W13</text>
+<rect x="116" y="450" width="44" height="40" rx="8" fill="#16212e" stroke="#ff5c7a" stroke-opacity=".5"/><text x="138" y="469" font-size="17" text-anchor="middle">🖼️</text><text x="138" y="484" font-size="10" text-anchor="middle" fill="#9fb2c3">W14</text>
+</g>
+<g><rect x="40" y="550" width="440" height="172" rx="14" fill="#0f1722" stroke="#b48cff" stroke-opacity=".85" stroke-width="2"/><rect x="40" y="564" width="5" height="144" rx="2.5" fill="#b48cff"/>
+<circle cx="66" cy="576" r="6" fill="#b48cff"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<text x="84" y="581" font-size="13" letter-spacing="3" fill="#b48cff" font-weight="700">PHASE 4</text>
+<text x="64" y="612" font-size="24" font-weight="800" fill="#f3f6fa">SERVER INTERNALS</text>
+<text x="460" y="581" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 15-19 · Days 71-95</text>
+<text x="64" y="638" font-size="14" fill="#b9c8d6">XXE, SSRF, traversal, command injection, upload,</text>
+<text x="64" y="657" font-size="14" fill="#b9c8d6">SSTI, deserialization, logic.</text>
+<rect x="64" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#b48cff" stroke-opacity=".5"/><text x="86" y="689" font-size="17" text-anchor="middle">📄</text><text x="86" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W15</text>
+<rect x="116" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#b48cff" stroke-opacity=".5"/><text x="138" y="689" font-size="17" text-anchor="middle">🌐</text><text x="138" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W16</text>
+<rect x="168" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#b48cff" stroke-opacity=".5"/><text x="190" y="689" font-size="17" text-anchor="middle">⚙️</text><text x="190" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W17</text>
+<rect x="220" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#b48cff" stroke-opacity=".5"/><text x="242" y="689" font-size="17" text-anchor="middle">🧬</text><text x="242" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W18</text>
+<rect x="272" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#b48cff" stroke-opacity=".5"/><text x="294" y="689" font-size="17" text-anchor="middle">🧠</text><text x="294" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W19</text>
+</g>
+<g><rect x="520" y="550" width="440" height="172" rx="14" fill="#0f1722" stroke="#2ee6c5" stroke-opacity=".85" stroke-width="2"/><rect x="520" y="564" width="5" height="144" rx="2.5" fill="#2ee6c5"/>
+<circle cx="546" cy="576" r="6" fill="#2ee6c5"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+<text x="564" y="581" font-size="13" letter-spacing="3" fill="#2ee6c5" font-weight="700">PHASE 5</text>
+<text x="544" y="612" font-size="24" font-weight="800" fill="#f3f6fa">MODERN STACK</text>
+<text x="940" y="581" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 20-21 · Days 96-105</text>
+<text x="544" y="638" font-size="14" fill="#b9c8d6">JWT, OAuth, APIs, GraphQL, NoSQL.</text>
+<rect x="544" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#2ee6c5" stroke-opacity=".5"/><text x="566" y="689" font-size="17" text-anchor="middle">🎫</text><text x="566" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W20</text>
+<rect x="596" y="670" width="44" height="40" rx="8" fill="#16212e" stroke="#2ee6c5" stroke-opacity=".5"/><text x="618" y="689" font-size="17" text-anchor="middle">🔌</text><text x="618" y="704" font-size="10" text-anchor="middle" fill="#9fb2c3">W21</text>
+</g>
+<g><rect x="520" y="770" width="440" height="172" rx="14" fill="#0f1722" stroke="#ff8a3d" stroke-opacity=".85" stroke-width="2"/><rect x="520" y="784" width="5" height="144" rx="2.5" fill="#ff8a3d"/>
+<circle cx="546" cy="796" r="6" fill="#ff8a3d"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<text x="564" y="801" font-size="13" letter-spacing="3" fill="#ff8a3d" font-weight="700">PHASE 6</text>
+<text x="544" y="832" font-size="24" font-weight="800" fill="#f3f6fa">ADVANCED</text>
+<text x="940" y="801" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 22-24 · Days 106-120</text>
+<text x="544" y="858" font-size="14" fill="#b9c8d6">Host header, caches, smuggling, prototype pollution,</text>
+<text x="544" y="877" font-size="14" fill="#b9c8d6">WebSockets, races.</text>
+<rect x="544" y="890" width="44" height="40" rx="8" fill="#16212e" stroke="#ff8a3d" stroke-opacity=".5"/><text x="566" y="909" font-size="17" text-anchor="middle">🏷️</text><text x="566" y="924" font-size="10" text-anchor="middle" fill="#9fb2c3">W22</text>
+<rect x="596" y="890" width="44" height="40" rx="8" fill="#16212e" stroke="#ff8a3d" stroke-opacity=".5"/><text x="618" y="909" font-size="17" text-anchor="middle">🚚</text><text x="618" y="924" font-size="10" text-anchor="middle" fill="#9fb2c3">W23</text>
+<rect x="648" y="890" width="44" height="40" rx="8" fill="#16212e" stroke="#ff8a3d" stroke-opacity=".5"/><text x="670" y="909" font-size="17" text-anchor="middle">🧪</text><text x="670" y="924" font-size="10" text-anchor="middle" fill="#9fb2c3">W24</text>
+</g>
+<g><rect x="40" y="770" width="440" height="172" rx="14" fill="#0f1722" stroke="#c5ff3d" stroke-opacity=".85" stroke-width="2"/><rect x="40" y="784" width="5" height="144" rx="2.5" fill="#c5ff3d"/>
+<circle cx="66" cy="796" r="6" fill="#c5ff3d"><animate attributeName="r" values="5;9;5" dur="2.4s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
+<text x="84" y="801" font-size="13" letter-spacing="3" fill="#c5ff3d" font-weight="700">PHASE 7</text>
+<text x="64" y="832" font-size="24" font-weight="800" fill="#f3f6fa">CAPSTONE</text>
+<text x="460" y="801" font-size="13" text-anchor="end" fill="#9fb2c3">Weeks 25-26 · Days 121-130</text>
+<text x="64" y="858" font-size="14" fill="#b9c8d6">No hints, mystery labs, retesting, your own</text>
+<text x="64" y="877" font-size="14" fill="#b9c8d6">methodology.</text>
+<rect x="64" y="890" width="44" height="40" rx="8" fill="#16212e" stroke="#c5ff3d" stroke-opacity=".5"/><text x="86" y="909" font-size="17" text-anchor="middle">🔗</text><text x="86" y="924" font-size="10" text-anchor="middle" fill="#9fb2c3">W25</text>
+<rect x="116" y="890" width="44" height="40" rx="8" fill="#16212e" stroke="#c5ff3d" stroke-opacity=".5"/><text x="138" y="909" font-size="17" text-anchor="middle">🏁</text><text x="138" y="924" font-size="10" text-anchor="middle" fill="#9fb2c3">W26</text>
+</g>
+<g><rect x="40" y="86" width="92" height="20" rx="10" fill="#3dff8f"><animate attributeName="opacity" values="1;.55;1" dur="1.8s" repeatCount="indefinite"/></rect><text x="86" y="100" font-size="12" font-weight="800" text-anchor="middle" fill="#04170c">START HERE</text></g>
+<text x="480" y="976" font-size="16" text-anchor="end" fill="#ffb454" font-weight="700">FINISH: Elite Hunter 🏁</text>
+<circle r="9" fill="#ffb454"><animateMotion dur="16s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle><circle r="16" fill="none" stroke="#ffb454" stroke-opacity=".6"><animateMotion dur="16s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+<text x="40" y="1014" font-size="13" fill="#9fb2c3">Each week = 5 study days + review + rest. Every phase builds on the previous one.</text></g></svg>
