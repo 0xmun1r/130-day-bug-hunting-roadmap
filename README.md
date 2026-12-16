@@ -81,12 +81,6 @@ All 33 topics: **[resources/README.md](resources/README.md)**
 
 Animated landing page, a sidebar with all 26 weeks, **Next / Previous** buttons on every page, search, and dark/light mode. Same content as this repo, nicer to read on phone and laptop.
 
-<details>
-<summary>Maintainer note: how the site is published</summary>
-
-The site lives in `website/` (Docusaurus) and is published by the *deploy-site* workflow in `.github/workflows/deploy.yml`. In GitHub: **Settings → Pages → Source: GitHub Actions**, then push to `main`.
-
-</details>
 
 ## Good to know
 
